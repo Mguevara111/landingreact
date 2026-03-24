@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /gracias/
 
-Sitemap: https://tu-dominio.com/sitemap.xml
+
+Sitemap: https://mguevara111.github.io/landingreact/sitemap.xml
